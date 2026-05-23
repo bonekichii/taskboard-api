@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    { "source": "/api/graphql",           "destination": "/api/graphql" },
+    { "source": "/api/projects",          "destination": "/api/projects/index" },
+    { "source": "/api/projects/:id/tasks","destination": "/api/projects/[id]/tasks" },
+    { "source": "/api/tasks/:id",         "destination": "/api/tasks/[id]" }
+  ]
+}

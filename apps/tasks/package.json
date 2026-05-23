@@ -1,0 +1,24 @@
+{
+  "name": "@taskboard/tasks",
+  "version": "0.0.1",
+  "private": true,
+  "scripts": {
+    "dev": "vercel dev",
+    "build": "tsc --noEmit",
+    "type-check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@taskboard/db": "*",
+    "@taskboard/shared": "*",
+    "@apollo/server": "^4.11.0",
+    "graphql": "^16.9.0",
+    "jsonwebtoken": "^9.0.2",
+    "zod": "^3.23.0"
+  },
+  "devDependencies": {
+    "@types/jsonwebtoken": "^9.0.6",
+    "@types/node": "^20.0.0",
+    "@vercel/node": "^3.2.0",
+    "typescript": "^5.4.0"
+  }
+}

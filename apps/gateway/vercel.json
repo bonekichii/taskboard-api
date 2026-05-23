@@ -1,0 +1,24 @@
+{
+  "rewrites": [
+    {
+      "source": "/api/auth/:path*",
+      "destination": "https://auth-taskboard.vercel.app/api/auth/:path*"
+    },
+    {
+      "source": "/api/graphql",
+      "destination": "https://tasks-taskboard.vercel.app/api/graphql"
+    },
+    {
+      "source": "/api/projects/:path*",
+      "destination": "https://tasks-taskboard.vercel.app/api/projects/:path*"
+    },
+    {
+      "source": "/api/tasks/:path*",
+      "destination": "https://tasks-taskboard.vercel.app/api/tasks/:path*"
+    },
+    {
+      "source": "/api/pusher/:path*",
+      "destination": "https://notif-taskboard.vercel.app/api/pusher/:path*"
+    }
+  ]
+}
